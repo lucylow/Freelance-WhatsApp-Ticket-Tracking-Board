@@ -7,7 +7,7 @@ For every ticket the system must automatically store the customer’s name, phon
 Please build this as a web app that I can host myself. I’m open to popular stacks—Node.js, Laravel, or Python are all fine as long as the final solution reliably connects through the official WhatsApp Business API (or a reputable provider such as Twilio or 360dialog) and respects Meta’s policies.
 
 Deliverables
-• A deployable source code package (frontend, backend, database schema)
+• A deployable source code package (frontend, backend, database schema) 
 • Installation guide and environment variable template
 • Short video or screenshot walkthrough showing a ticket moving from new → in progress → completed and the stored customer data visible on the card
 
