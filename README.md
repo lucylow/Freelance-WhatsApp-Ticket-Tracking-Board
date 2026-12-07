@@ -1,4 +1,4 @@
-### A WhatsApp-integrated customer support and ticket management platform
+# A WhatsApp-integrated customer support and ticket management platform
 
 <p align="center">
   <strong>WhatsApp Support CRM</strong><br/>
