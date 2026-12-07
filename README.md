@@ -1,5 +1,3 @@
-# WhatsApp Support CRM v24
-
 ### A WhatsApp-integrated customer support and ticket management platform
 
 <p align="center">
